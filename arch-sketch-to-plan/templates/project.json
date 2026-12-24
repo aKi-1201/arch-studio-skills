@@ -1,0 +1,35 @@
+{
+  "name": "專案名稱（例：蟾蜍山樂齡公益空間）",
+  "course": "課程與題目（例：建築設計三 P1）",
+  "site_cad": "相對於本檔的基地 CAD 路徑（DXF；DWG 先用 dwg2dxf.py 轉）",
+  "site_layers": {
+    "（基地 CAD 的圖層名）": "A-SITE",
+    "（道路邊線圖層）": "X-ROAD-EDGE",
+    "（鄰房圖層）": "X-BLDG",
+    "（等高線圖層）": "X-CONT"
+  },
+  "frame": {
+    "origin": [0.0, 0.0],
+    "angle_deg": 0.0,
+    "unit": 1000.0,
+    "north_deg": 90.0,
+    "_說明": "origin = 地界上當原點的角點（世界座標）；angle = 原點→第二點的方位；unit = 每公尺幾個 CAD 單位；north_deg = 真北在局部座標的方向"
+  },
+  "site": {
+    "boundary_local": [[0.0, 0.0]],
+    "area_m2": null
+  },
+  "revit": false,
+  "language": "en",
+  "scales": {"site": 200, "plan": 100},
+  "levels": {"1F": 0.0},
+  "sheets": {
+    "_說明": "評圖要求的圖面清單、比例、紙張（從課綱／交圖規定抄，附出處）",
+    "items": []
+  },
+  "deadlines": [],
+  "stage": {"1F": 1},
+  "out_dir": "out",
+  "deliver_dir": "出圖",
+  "outputs": {}
+}

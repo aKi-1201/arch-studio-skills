@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+# 來源不允許重新散布的 CAD 圖塊（見 arch-sketch-to-plan/assets/blocks/SOURCES.md）
+arch-sketch-to-plan/assets/blocks/_raw/
+arch-sketch-to-plan/assets/blocks/library.dxf
+arch-sketch-to-plan/assets/blocks/catalog.json

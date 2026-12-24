@@ -1,0 +1,48 @@
+{
+  "name": "SAMPLE HOUSE",
+  "_說明": "長度 m；座標 = 平面 generator 的局部座標（+x 向右、+y 往圖面上方）；levels = 各層 FL。底線開頭的鍵不讀。整份換成自己的專案。",
+  "levels": {"1F": 0.0, "2F": 4.2, "3F": 7.4, "RF": 10.6},
+  "slab_t": 0.18,
+  "rail_h": 1.10,
+  "beams": {"girder": [0.30, 0.60], "secondary": [0.25, 0.45], "min_clear_height": 2.10},
+  "window_detail": {"frame": 0.05, "mullion": 0.05, "reveal": 0.10, "depth": 0.07},
+
+  "revit": {
+    "key": "smp",
+    "_key": "短代號：註解標記 agent:<key>:…、類型與材料名稱的開頭；一個專案用一個、開工後不要改",
+    "doc": null,
+    "_doc": "Revit 檔名（get_context 的 document.title）。填了之後，開著別的檔案時一律拒絕執行",
+    "column_family": "混凝土柱", "column_params": ["柱寬", "柱深"],
+    "beam_family": "混凝土樑", "beam_params": ["樑寬", "樑深"],
+    "_family": "族群名稱開頭＋寬、深參數名（跟樣板語言有關）。樣板沒有這個族群時自動改用實體量體",
+    "wall_src": null, "floor_src": null, "rail_src": null, "topo_ground": null, "topo_road": null,
+    "materials": {}
+  },
+
+  "landscape": {
+    "beds": [{"outer": [[-2.5, -5.0], [3.0, -5.0], [3.0, -3.6], [-2.5, -3.6]]}],
+    "trees": [{"c": [10.5, -4.5], "h": 5.0, "crown": 3.6, "clear": 2.0}]
+  },
+
+  "elevation": {
+    "scale": 200, "paper": "A3", "style": "line", "light": "right",
+    "sides": {
+      "S": {"title": "SOUTH ELEVATION", "grid": {"1": 0.0, "2": 6.0, "3": 12.0}},
+      "N": {"title": "NORTH ELEVATION", "grid": {"1": 0.0, "2": 6.0, "3": 12.0}},
+      "W": {"title": "WEST ELEVATION", "grid": {"A": 0.0, "B": 9.0}},
+      "E": {"title": "EAST ELEVATION", "grid": {"A": 0.0, "B": 9.0}}
+    }
+  },
+
+  "section": {
+    "scale": 200, "paper": "A3", "key_plan_z": 0.0,
+    "_key_plan_z": "索引平面取哪個高程的牆（m）",
+    "cuts": {
+      "A": {"_": "橫向：切過起居、臥室", "line": [[8.6, -4.0], [8.6, 12.0]], "look": "W", "depth": 9, "grid": {"A": 0.0, "B": 9.0},
+            "rooms": [{"t": "LOBBY", "at": 3.0, "z": "1F"}, {"t": "BEDROOM", "at": 3.0, "z": "3F"}],
+            "furniture": [{"k": "sofa", "at": [6.0, 3.0], "z": "1F"}, {"k": "table", "at": [6.0, 4.6], "z": "2F"}, {"k": "bed", "at": [6.0, 3.0], "z": "3F", "view": "side", "back": "L"}]},
+      "B": {"_": "長向：切過樓梯", "line": [[-2.0, 7.0], [14.0, 7.0]], "look": "N", "depth": 6, "grid": {"1": 0.0, "2": 6.0, "3": 12.0},
+            "rooms": [{"t": "STAIR HALL", "at": 9.5, "z": "1F"}, {"t": "OPEN OFFICE", "at": 3.0, "z": "2F"}]}
+    }
+  }
+}
